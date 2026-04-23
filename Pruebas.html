@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosotros - Hospital Vida Prospera</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f8fb;
+}
+
+/* 🔵 CARRUSEL */
+.carousel {
+  position: relative;
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* BOTONES SIN CONTORNO */
+.btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.3);
+  border: none;
+  color: white;
+  font-size: 35px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.prev { left: 15px; }
+.next { right: 15px; }
+
+.btn:hover {
+  background: rgba(0,0,0,0.6);
+}
+
+/* 🔵 CONTENIDO */
+.container {
+  width: 90%;
+  margin: 50px auto;
+}
+
+h2 {
+  text-align: center;
+  color: #2a7ab9;
+  margin-bottom: 10px;
+}
+
+.intro {
+  text-align: center;
+  color: #555;
+  max-width: 800px;
+  margin: auto;
+  margin-bottom: 40px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card h3 {
+  color: #2a7ab9;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+</style>
+</head>
+
+<body>
+
+
+<div class="carousel">
+
+  <div class="slide active">
+    <img src="https://hospitalangeles.com/assets/img/servicios_hospital/16/0_Fachada-HALindavista.jpg">
+  </div>
+
+  <div class="slide">
+    <img src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289">
+  </div>
+
+  <div class="slide">
+    <img src="https://hospitalangeles.com/assets/img/servicios_hospital/16/Habitaciones-HALindavista.jpg">
+  </div>
+
+</div>
+
+
+<div class="container">
+
+  <h2>Sobre Hospital Vida Prospera</h2>
+
+  <p class="intro">
+    El Hospital Vida Prospera es una institución médica comprometida con brindar atención de alta calidad,
+    combinando tecnología de vanguardia con un enfoque humano y cercano hacia nuestros pacientes.
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b">
+      <div class="card-content">
+        <h3>Nuestra Historia</h3>
+        <p>
+          Fundado en 2005, el Hospital Vida Prospera nació con el objetivo de ofrecer servicios médicos accesibles
+          y de excelencia. A lo largo de los años, hemos crecido hasta convertirnos en un referente regional
+          en atención hospitalaria.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118">
+      <div class="card-content">
+        <h3>Misión</h3>
+        <p>
+          Proporcionar atención médica integral con altos estándares de calidad, priorizando la seguridad,
+          el bienestar y la satisfacción de nuestros pacientes.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581595219315-a187dd40c322">
+      <div class="card-content">
+        <h3>Visión</h3>
+        <p>
+          Ser un hospital líder en innovación médica, reconocido por su excelencia en servicios de salud
+          y su compromiso con la comunidad.
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="data:image/jpeg;base64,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">
+      <div class="card-content">
+        <h3>Nuestros Valores</h3>
+        <p>
+          Ética profesional, respeto, responsabilidad, innovación y compromiso con la salud de nuestros pacientes
+          son los pilares que guían nuestro trabajo diario.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+let index = 0;
+const slides = document.querySelectorAll(".slide");
+
+function mostrarSlide(i) {
+  slides.forEach(s => s.classList.remove("active"));
+  slides[i].classList.add("active");
+}
+
+function cambiarSlide(direccion) {
+  index += direccion;
+  if (index >= slides.length) index = 0;
+  if (index < 0) index = slides.length - 1;
+  mostrarSlide(index);
+}
+
+setInterval(() => {
+  cambiarSlide(1);
+}, 5000);
+</script>
+
+<section style="background:#ffffff; padding:50px 20px;">
+  <div style="max-width:1000px; margin:auto; text-align:center;">
+    <h2 style="color:#2a7ab9;">¿Por qué elegirnos?</h2>
+    <p style="color:#555; margin-top:15px;">
+      En Hospital Vida Prospera brindamos atención médica de calidad, con tecnología moderna
+      y un equipo de especialistas comprometidos con tu bienestar.
+    </p>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px,1fr)); gap:20px; margin-top:30px;">
+      
+      <div>
+        <h3 style="color:#3498db;">+20 años</h3>
+        <p>Experiencia médica</p>
+      </div>
+
+      <div>
+        <h3 style="color:#3498db;">24/7</h3>
+        <p>Atención de urgencias</p>
+      </div>
+
+      <div>
+        <h3 style="color:#3498db;">+50</h3>
+        <p>Especialistas</p>
+      </div>
+
+      <div>
+        <h3 style="color:#3498db;">100%</h3>
+        <p>Compromiso con pacientes</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<footer style="background:#000000; color:white; text-align:center; padding:20px;">
+  <div style="max-width:1000px; margin:auto; display:grid; grid-template-columns:repeat(auto-fit, minmax(300px,1fr)); gap:30px;">
+    
+    <div>
+      <h2 style="color:#ececec;">Horario de Atención</h2>
+      <p>Lunes - Viernes: 8:00 AM - 8:00 PM</p>
+      <p>Sábados: 9:00 AM - 4:00 PM</p>
+      <p>Urgencias: 24 horas</p>
+    </div>
+
+    <div>
+      <h2 style="color:#ededee;">Contacto</h2>
+      <p>📍 Dirección: Calle Insurgentes San Cristobal Ecatepec #123</p>
+      <p>📞 Teléfono: 55 1234 5678</p>
+      <p>✉️ Email: www.VidaProspera.com</p>
+    </div>
+
+  </div>
+</footer>
+  
+</body>
+</html>
